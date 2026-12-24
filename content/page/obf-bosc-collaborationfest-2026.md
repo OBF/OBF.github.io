@@ -18,7 +18,7 @@ CollaborationFest 2026 was a collaborative work event at which about 30 particip
 BOSC has organized CollaborationFests (aka CoFests) every year before or after ISMB since 2010.
 The 2026 CoFest took place after ISMB 2026, July 17-18, in Washington, DC.
 
-Reports on BOSC 2026 and CollaborationFest 2026 will be published soon in [F1000Research](https://f1000research.com/collections/BOSC). We would like to acknolwedge the CoFest organizing team, Allissa Dillman, Van Q. Truong, Padmashri Saravanan, Param Desai, and Hervé Mênager for making this event possible.
+Reports on BOSC 2026 and CollaborationFest 2026 will be published soon in [F1000Research](https://f1000research.com/collections/BOSC). We would like to acknowledge the CoFest organizing team - Allissa Dillman, Van Q. Truong, Padmashri Saravanan, Param Desai, and Hervé Ménager - for making this event possible.
 
 {{< columns >}}
 
