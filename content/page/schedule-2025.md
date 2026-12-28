@@ -21,7 +21,7 @@ Open Knowledge Bases in the Age of Generative AI
 
 {{< column >}}
 
-<img src="/img/2025/2025-05-12-Christine-Orengo-square.png" alt ="Christine Orengo" style="width:60%"/>
+<img src="/img/2025/2025-05-12-Christine-Orengo-square.jpg" alt ="Christine Orengo" style="width:60%"/>
 
 [KEYNOTE: Christine Orengo](/events/bosc-2025/bosc-2025-keynotes)
 <br />
@@ -35,7 +35,7 @@ Working together to develop, promote and protect our data resources: Lessons lea
 
 ## [Panel: Data Sustainability](/events/bosc-2025/panel/)
 
- <img src="/img/2025/2025-07-16-panel-ribbon.png" alt ="Panelists" style="width:90%"/>
+ <img src="/img/2025/2025-07-16-panel-ribbon.jpg" alt ="Panelists" style="width:90%"/>
 
 </div>
 

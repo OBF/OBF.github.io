@@ -25,11 +25,11 @@ Thanks to the Event Fellowship from the Open Bioinformatics Foundation (OBF), I 
 ## Day 1: Teaching and Kicking Things Off
 The conference started with workshops and tutorials, along with the ISCB Student Council Symposium. I was excited (and a little nervous!) to help organize and lead a tutorial on Mendelian Randomization (MR), together with two colleagues from my group. We had around 17 participants from different backgrounds and career stages join us for an interactive session on causal inference. We covered key assumptions, common pitfalls like pleiotropy, and hands-on examples in R. It was really rewarding to see people engage, ask questions, and reflect on how these methods might apply to their own work. If you are interested, you can find the tutorial slides and other information on the [Tutorial Page](https://donertas-group.github.io/ismb2025_mr_tutorial/).
 
-![Ongoing Tutorial on Causal Inference](/img/2025/2025-08-25-TA3.png)
+![Ongoing Tutorial on Causal Inference](/img/2025/2025-08-25-TA3.jpg)
 
 In the evening, we heard a fantastic keynote from John Jumper, who shared the story behind AlphaFold. He walked us through the ups and downs of building such a groundbreaking method, and how many of their ideas came from trial and error. It was fascinating and also really encouraging to hear how persistence and curiosity shaped their success.
 
-![Janet Thornton introducing the keynote speaker, John Jumper](/img/2025/2025-08-25-TA2.png)
+![Janet Thornton introducing the keynote speaker, John Jumper](/img/2025/2025-08-25-TA2.jpg)
 
 ## Day 2–4: Talks, Posters, and Conversations
 The second day opened with a keynote from Amos Bairoch, who spoke about the ongoing challenges in biocuration. With so much biological data being generated, his talk highlighted just how important curated, high-quality data resources are, and how we need to keep investing in them.
@@ -48,7 +48,7 @@ The conference wrapped up with a conversation with David Baker, who shared his i
 ## Exploring Liverpool
 In between conference sessions, I made sure to explore a bit of Liverpool. The dockside area near the venue was lovely to walk around—full of history, great views of the Mersey, and a surprisingly peaceful vibe despite all the conference hustle.
 
-![John Lennon Peace Monument on the left, and the Wheel of Liverpool on the right](/img/2025/2025-08-25-TA5.png)
+![John Lennon Peace Monument on the left, and the Wheel of Liverpool on the right](/img/2025/2025-08-25-TA5.jpg)
 
 ---
 
