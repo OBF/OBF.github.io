@@ -31,13 +31,13 @@ It was encouraging to see a strong interest in my poster, with attendees eager t
 
 ![](/wp-content/uploads/2024/11/image-763x1024.jpeg)P _ic 2 : Poster presentation_
 
-![](/wp-content/uploads/2024/11/image-3-1024x768.jpeg)_Pic 3 : Workshop on Drug Response Prediction and Graph Neural Network(GNN)_
+![](/wp-content/uploads/2024/11/image-3.jpeg)_Pic 3 : Workshop on Drug Response Prediction and Graph Neural Network(GNN)_
 
 #### **Building Quality Connections**
 
 One of the most enriching parts of the conference was meeting new friends and potential collaborators. A memorable group of PhD students from Osaka, Hokkaido and Oxford brought fresh perspectives and infectious enthusiasm, making our post-conference discussions both lively and enlightening. We shared experiences and stories over local food, discussing everything from research challenges to future aspirations.
 
-![](/wp-content/uploads/2024/11/image-2-1024x768.jpeg)
+![](/wp-content/uploads/2024/11/image-2.jpeg)
 
 ![](/wp-content/uploads/2024/11/image-1-1024x576.jpeg)_Pic4 -5 : A group of friends from  Osaka , Hokkaido and Oxford_
 
