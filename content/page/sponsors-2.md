@@ -6,6 +6,7 @@ cover:
 date: "2019-03-02T06:24:58+00:00"
 guid: https://www.open-bio.org/wp/?page_id=3098
 title: Sponsors
+logo_max_width: 500px
 url: /events/bosc-2022/sponsors/
 
 ---

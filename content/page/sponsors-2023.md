@@ -6,6 +6,7 @@ cover:
 date: "2024-02-15T16:34:29+00:00"
 guid: https://www.open-bio.org/?page_id=7659
 title: Sponsors - 2023
+logo_max_width: 500px
 url: /events/sponsors-2023/
 
 ---
