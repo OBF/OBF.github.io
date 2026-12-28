@@ -2,7 +2,7 @@
 author: khokamp
 cover:
   alt: BOSC2023-crowded-room-Bastian - 1 (1)
-  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.png
+  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.jpg
 date: "2024-01-24T16:09:52+00:00"
 title: Submit to BOSC 2026
 url: /events/bosc-2026/submit/

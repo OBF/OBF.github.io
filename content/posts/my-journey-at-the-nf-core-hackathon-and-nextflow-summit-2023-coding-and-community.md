@@ -40,10 +40,10 @@ Raquel's presentation at the Nextflow Summit.
 
 But it wasn't all work! The summit ensured our schedules were packed with fascinating talks and social events. Making paella, going for runs, and attending a fancy party at the Barcelona port with Seqera's new sponsored team were just a few highlights. These experiences were fun and engaging, truly enjoyable events. Plus Barcelona, with its incredible beauty, was the perfect host. A walk – and a run – along the beach was a nostalgic reminder of my coastal hometown (Cadiz, Spain), bringing a piece of my heart into this global gathering.
 
-![](/wp-content/uploads/2023/12/Combined_3-1-1024x807.png)_Top: Morning run along the beach; bottom left Shoko dinner party; bottom right: Social event in La Patente - cooking traditional paella._
+![](/wp-content/uploads/2023/12/Combined_3-1-1024x807.jpg)_Top: Morning run along the beach; bottom left Shoko dinner party; bottom right: Social event in La Patente - cooking traditional paella._
 
 In conclusion, the nf-core Hackathon and Nextflow Summit 2023 were more than just gatherings; they were vibrant showcases of innovation, collaboration, and diverse cultures. With the support of the OBF travel grant and my supervisor, I've come back not only re-energized about my work but also enriched with valuable new professional connections.
 
-![](/wp-content/uploads/2023/12/Figure6.png)
+![](/wp-content/uploads/2023/12/Figure6.jpg)
 
 _Participants at the nf-core hackathon_

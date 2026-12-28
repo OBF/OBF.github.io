@@ -6,7 +6,7 @@ category:
   - community
 cover:
   alt: Crowded room in the joint BOSC/Bio-Ontologies session in 2023
-  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.png
+  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.jpg
 
 date: "2025-03-30T02:30:32+00:00"
 draft: false

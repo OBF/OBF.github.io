@@ -55,7 +55,7 @@ Diallo Lab](https://diallolab.com)
 
 {{< columns >}}
 
-![Lunch at the 2023 BOSC CoFest](/wp-content/uploads/2023/08/CoFest2023-lunch-1.png)
+![Lunch at the 2023 BOSC CoFest](/wp-content/uploads/2023/08/CoFest2023-lunch-1.jpg)
 
 {{< column >}}
 

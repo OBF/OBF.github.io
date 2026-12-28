@@ -44,7 +44,7 @@ Dr. Munoz-Torres strives to improve diversity in representation within the genom
 
 ##### Gary McDowell (Lightoller, LLC)
 
-![Gary McDowell](/wp-content/uploads/2022/05/Gary.png)
+![Gary McDowell](/wp-content/uploads/2022/05/Gary.jpg)
 
 Gary McDowell is the founder of Lightoller LLC, a consultancy providing expertise on early career researchers, with the goal of ensuring that future generations of researchers can reach their potential to solve problems for society. Originally from Northern Ireland, Gary has a Masters in Chemistry and PhD in Oncology from the University of Cambridge, U.K. He carried out postdoctoral research at Boston Children’s Hospital then Tufts University and helped organize a symposium in Boston in 2014 to give a voice to early career researchers (resulting in the White Paper, “Shaping the Future of Research: a perspective from junior scientists”). In 2016 he co-founded and became Executive Director of the nonprofit “Future of Research", and since 2019 he has worked as a consultant through Lightoller LLC focusing on advising institutions on how to better support future generations of researchers, and to provide early career researchers with tools and strategies to effect change. He has worked on the role of early career researchers in journal article peer review, paying particular attention to the hidden yet vital role they play in the process, shedding a light on ghostwriting in journal peer review and the lack of access to authentic training experiences.
 

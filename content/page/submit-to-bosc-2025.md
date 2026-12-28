@@ -2,7 +2,7 @@
 author: khokamp
 cover:
   alt: BOSC2023-crowded-room-Bastian - 1 (1)
-  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.png
+  image: /wp-content/uploads/2023/08/BOSC2023-crowded-room-Bastian-1-1.jpg
 date: "2024-01-24T16:09:52+00:00"
 guid: https://www.open-bio.org/?page_id=7623
 title: Submit to BOSC 2025
@@ -22,7 +22,7 @@ Please see below for submission instructions.
 
 {{< column >}}
 
-![Poster from BOSC 2022](/wp-content/uploads/2022/11/Festus-Nyastimi-poster-BOSC2022.png)
+![Poster from BOSC 2022](/wp-content/uploads/2022/11/Festus-Nyastimi-poster-BOSC2022.jpg)
 
 ![Photo of some speakers at BOSC 2024](/wp-content/uploads/2024/08/speakers-in-Standards-and-frameworks-for-open-science-session-1.jpeg)
 
