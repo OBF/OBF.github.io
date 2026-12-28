@@ -94,7 +94,7 @@ We gratefully accept sponsorships from private companies and organizations. In t
 - offer honoraria to keynote speakers
 - pay for captioning and translations
 
-![](/wp-content/uploads/2020/09/BOSC2020-party-attendees-e1609719125821.png)
+![](/wp-content/uploads/2020/09/BOSC2020-party-attendees-e1609719125821.jpg)
 
 ## Sponsoring BOSC
 

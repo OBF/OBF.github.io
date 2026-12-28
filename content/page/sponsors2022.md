@@ -2,7 +2,7 @@
 author: nlharris
 cover:
   alt: ""
-  image: /wp-content/uploads/2021/06/image-8.png
+  image: /wp-content/uploads/2021/06/image-8.jpg
 date: "2024-02-15T16:33:21+00:00"
 draft: "true"
 guid: https://www.open-bio.org/?page_id=7658
@@ -84,7 +84,7 @@ We gratefully accept sponsorships from private companies and organizations. In t
 - offer honoraria to keynote speakers
 - pay for captioning and translations
 
-![](/wp-content/uploads/2020/09/BOSC2020-party-attendees-e1609719125821.png)
+![](/wp-content/uploads/2020/09/BOSC2020-party-attendees-e1609719125821.jpg)
 
 ## Sponsoring BOSC
 
