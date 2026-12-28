@@ -22,7 +22,7 @@ Under this plan, BOSC 2015 would have been shortly before ISMB/ECCB, but in Nor
 
 Here is the summary of responses to the questions about the location of BOSC 2015:
 
-![BOSC2015_locations](https://news.obf.io/wp-content/uploads/2014/09/BOSC2015_locations.png)![BOSC2015_GCC](https://news.obf.io/wp-content/uploads/2014/09/BOSC2015_GCC.png)
+![BOSC2015_locations](/wp-content/uploads/2014/09/BOSC2015_locations.png)![BOSC2015_GCC](/wp-content/uploads/2014/09/BOSC2015_GCC.png)
 
 Although the survey is now closed, we are always happy to hear your suggestions for BOSC 2015. (We are particularly interested in increasing diversity at BOSC, and welcome suggestions of people to invite.) You can reach us at [bosc@open-bio.org](mailto:bosc@open-bio.org)
 
