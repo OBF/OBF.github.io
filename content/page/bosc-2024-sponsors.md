@@ -6,6 +6,7 @@ cover:
 date: "2024-08-20T12:30:00+00:00"
 guid: https://www.open-bio.org/?page_id=8105
 title: BOSC 2024 Sponsors
+logo_max_width: 500px
 url: /events/bosc-2024/bosc-2024-sponsors/
 
 ---

@@ -4,3 +4,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="manifest" href="/site.webmanifest">
+
+{{- /* Pages can set logo_max_width (e.g. 500px) to cap linked images such as sponsor logos. */ -}}
+{{ with .Params.logo_max_width }}
+<style>article a > img { max-width: min(100%, {{ . | safeCSS }}); }</style>
+{{ end }}
