@@ -8,6 +8,8 @@ title: CollaborationFest 2027
 url: /events/bosc-2027/collaborationfest
 aliases:
   - /events/bosc/collaborationfest2027/
+  # NEW COFEST PAGE NEXT YEAR? Move (don't copy) the two aliases below to it.
+  # See "Yearly BOSC checklist" in README.md.
   - /events/bosc/collaborationfest/
   - /events/collaborationfest/
 bosc: yes
