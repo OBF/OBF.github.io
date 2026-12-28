@@ -53,7 +53,7 @@ Mallory Freeberg, PhD, is the Human Genomics Team Leader at EMBL’s European Bi
 
 {{< column >}}
 
-<img src="/img/2026/2026-06-08-Mallory-Freeberg-2.png" alt ="Mallory Freeberg" style="width:90%"/>
+<img src="/img/2026/2026-06-08-Mallory-Freeberg-2.jpg" alt ="Mallory Freeberg" style="width:90%"/>
 
 {{< endcolumns >}}
 
