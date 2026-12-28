@@ -19,7 +19,7 @@ title: '<strong>Spotlight on diversity: Jenea Adams</strong>'
 url: /2023/07/10/spotlight-on-diversity-jenea-adams/
 
 ---
-Diversity, inclusion and accessibility (also known as Diversity, Equity and Inclusion, DEI) are a major part of BOSC’s mission and core values, and we pursue these goals in multiple ways. BOSC 2022, for example, included a [panel on Building and Sustaining Inclusive Open Science Communities](/events/bosc-2022/bosc-2022-panel/), with panelists who not only were experts on the topic but also themselves belong to various groups that are typically underrepresented in our community. And with generous support from our [sponsors](/events/sponsors), each year we provide free registration to 10-20 BOSC participants as part of the [OBF Event Fellowship program](/event-awards/)), which aims to increase diverse participation at events related to open source bioinformatics and open science.
+Diversity, inclusion and accessibility (also known as Diversity, Equity and Inclusion, DEI) are a major part of BOSC’s mission and core values, and we pursue these goals in multiple ways. BOSC 2022, for example, included a [panel on Building and Sustaining Inclusive Open Science Communities](/events/bosc-2022/bosc-2022-panel/), with panelists who not only were experts on the topic but also themselves belong to various groups that are typically underrepresented in our community. And with generous support from our [sponsors](/events/sponsors-2023/), each year we provide free registration to 10-20 BOSC participants as part of the [OBF Event Fellowship program](/event-awards/)), which aims to increase diverse participation at events related to open source bioinformatics and open science.
 
 ![](/wp-content/uploads/2023/07/Jenea-Adams-1-1-300x300.png)
 

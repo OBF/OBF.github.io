@@ -75,7 +75,7 @@ Hilmar calls meeting to order. All 3 current BoD members are present, so quorum 
   - Regular genomics hackathon being planned concurrent with the tutorials, led by Lonnie Welch and some work of his group.
   - Kam is overseer and chair, Lonnie Welch will be co-chair and help with coordinating between the different theme sessions.
   - ISCB's approval is due Dec 17, plan is to hit the ground running from that point on forward. We will be setting up OCS or EasyChair to manage the conference submissions.
-  - [BOSC 2009](/wiki/BOSC_2009) page and [its discussion page](/wiki/Talk:BOSC_2009) have dates and links.
+  - [BOSC 2009](/wiki/BOSC_2009) page and its discussion page have dates and links.
 - Lonnie invites ideas and input to the regulatory genomics software and design patterns themes.
 - Kam plans to subscribe all past conference participants to the BOSC-announce list, which is deemed fine unanimously.
 - Plan is to make the submitted planning document public after submission.

@@ -20,7 +20,7 @@ title: BOSC 2014 Keynote Speakers
 url: /2013/12/24/bosc-2014-keynote-speakers/
 
 ---
-Thanks to those who participated in the [BOSC 2014 Keynote Competition](http://news.open-bio.org/news/2013/12/bosc-2014-keynote-competition/)! Our winner is Manuel Corpas, who correctly surmised [Philip Bourne](https://twitter.com/pebourne):
+Thanks to those who participated in the [BOSC 2014 Keynote Competition](/2013/12/13/bosc-2014-keynote-competition/)! Our winner is Manuel Corpas, who correctly surmised [Philip Bourne](https://twitter.com/pebourne):
 
 https://twitter.com/manuelcorpas/status/412520369044463616
 

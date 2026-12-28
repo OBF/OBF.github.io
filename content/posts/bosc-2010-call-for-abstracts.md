@@ -19,7 +19,7 @@ BOSC is an ISMB 2010 Special Interest Group (SIG)
 Date: July 9-10, 2010
 Location: Boston, Massachusetts, USA
 BOSC 2010 web site: [/wiki/BOSC\_2010](/wiki/BOSC_2010)
-Abstract submission via Open Conference System site:  [http://events.open-bio.org/BOSC2010/openconf.php](http://events.open-bio.org/BOSC2010/openconf.php)
+Abstract submission via Open Conference System site:  http://events.open-bio.org/BOSC2010/openconf.php
 E-mail: bosc@open-bio.org
 Bosc-announce list:  [http://lists.open-bio.org/mailman/listinfo/bosc-announce](http://lists.open-bio.org/mailman/listinfo/bosc-announce) **Important Dates** **April 15: Abstract deadline**
 May 5:  Notification of accepted abstracts

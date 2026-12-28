@@ -23,7 +23,7 @@ url: /2021/03/24/join-us-at-bosc-2021/
 
 #### Key Dates
 
-**May 6, 2021 (11:59pm EDT): Deadline for** [**submitting one-page talk/poster abstracts**](/events/bosc/submit/)
+**May 6, 2021 (11:59pm EDT): Deadline for** **submitting one-page talk/poster abstracts**
 May 27: Talk/poster acceptance notifications
 June 3: Late poster (and Late-Breaking Lightning Talk) submission deadline
 June 10: Late poster / LBLT acceptance notifications
@@ -48,7 +48,7 @@ The complete ISMB/ECCB schedule is available [here](https://www.iscb.org/cms_add
 
 ##### Abstract submission
 
-We encourage you to [**submit abstracts**](/events/bosc/submit/) on any topic relevant to open source bioinformatics or open science. After review, some abstracts will be selected for lightning talks, longer talks, or posters. The deadline for abstract submission is **May 6th (11:59pm EDT / 03:59 (May 7th) UTC)!**
+We encourage you to **submit abstracts** on any topic relevant to open source bioinformatics or open science. After review, some abstracts will be selected for lightning talks, longer talks, or posters. The deadline for abstract submission is **May 6th (11:59pm EDT / 03:59 (May 7th) UTC)!**
 
 **BOSC session topics include** (but are not limited to):
 
@@ -66,7 +66,7 @@ Bioinformatics Open Source Project Reports (about new or existing projects)
 
 #### Requesting registration fee assistance
 
-We realize that the cost of ISMB/ECCB may be prohibitive for some. If you are [submitting an abstract to BOSC](/events/bosc-2021/submit/) and would have difficulty covering the cost of registration, you can request registration fee assistance. To make it easy, this request can be made right on the abstract submission form. (Only the conference chairs will see these fee assistance requests -- the abstract reviewers will not.) We regret that we will not be able to offer registration fee assistance for those who are not submitting abstracts. (But you should consider submitting an abstract! Even if your work is preliminary, it may qualify for a poster.)
+We realize that the cost of ISMB/ECCB may be prohibitive for some. If you are submitting an abstract to BOSC and would have difficulty covering the cost of registration, you can request registration fee assistance. To make it easy, this request can be made right on the abstract submission form. (Only the conference chairs will see these fee assistance requests -- the abstract reviewers will not.) We regret that we will not be able to offer registration fee assistance for those who are not submitting abstracts. (But you should consider submitting an abstract! Even if your work is preliminary, it may qualify for a poster.)
 
 #### Stay in touch!
 

@@ -13,7 +13,7 @@ title: 'David Twesigomwe: My BOSC 2021 Experience'
 url: /2021/09/07/david-twesigomwe-bosc2021/
 
 ---
-_The [BOSC-OBF 2021 Event Support Fund](”/2021/06/11/bosc-obf-2021-event-support-fund/”) was awarded to David Twesigomwe, a PhD student based at the [Sydney Brenner Institute for Molecular Bioscience (SBIMB)](https://www.wits.ac.za/research/sbimb) \- South Africa, to participate in [BOSC 2021](/events/bosc-2021/), an annual conference hosted by the [Open Bioinformatics Foundation (OBF)](https://www.open-bio.org). Based on the OBF Event Fellowship program, this fund aimed to facilitate participation of diverse researchers from historically underrepresented groups at BOSC to help wider awareness and adoption of open source bioinformatics practices in the biological research community. Find more information [here.](/travel-awards/)_
+_The [BOSC-OBF 2021 Event Support Fund](/2021/06/11/bosc-obf-2021-event-support-fund/) was awarded to David Twesigomwe, a PhD student based at the [Sydney Brenner Institute for Molecular Bioscience (SBIMB)](https://www.wits.ac.za/research/sbimb) \- South Africa, to participate in [BOSC 2021](/events/bosc-2021/), an annual conference hosted by the [Open Bioinformatics Foundation (OBF)](https://www.open-bio.org). Based on the OBF Event Fellowship program, this fund aimed to facilitate participation of diverse researchers from historically underrepresented groups at BOSC to help wider awareness and adoption of open source bioinformatics practices in the biological research community. Find more information [here.](/travel-awards/)_
 
 ![](https://lh4.googleusercontent.com/523fcIWovBbsbH4FLq-75qrPqG8Xze_CjNFQkrYg9yLszwe7lOvjzRFtKcQnmDa4oen1iUDa4E6oPLNGs-nE6wO84W5TVcAAAYrptZHEjGVVrxNrFsAJ_16vIsI5rw=s0)
 

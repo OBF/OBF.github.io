@@ -12,7 +12,7 @@ url: /events/bosc-2022/sponsors/
 ---
 # Sponsoring BOSC
 
-Page with current BOSC Sponsors: [open-bio.org/events/sponsors/](/events/sponsors/)
+Page with current BOSC Sponsors: [open-bio.org/events/bosc/sponsors/](/events/bosc/sponsors/)
 
 ## BOSC 2022 Platinum Sponsors
 

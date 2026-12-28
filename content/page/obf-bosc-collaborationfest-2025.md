@@ -125,4 +125,4 @@ https://github.com/SparkyDaBear/Intelligent_MetaData_ISMB_collaboration_fest_202
 
 ### Code of Conduct
 
-As part of ISMB/ECCB 2025, CollaborationFest 2025 is covered by the [ISCB Code of Ethics and Professional Conduct](https://www.iscb.org/iscb-policy-statements/iscb-code-of-ethics-and-professional-conduct).
+As part of ISMB/ECCB 2025, CollaborationFest 2025 is covered by the [ISCB Code of Ethics and Professional Conduct](https://www.iscb.org/about-iscb/policy-statements-bylaws-and-legal-documents/code-of-ethics-and-professional-conduct).

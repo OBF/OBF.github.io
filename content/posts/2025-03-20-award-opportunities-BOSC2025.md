@@ -48,7 +48,7 @@ Awards are made three times a year; the next **deadline is April 1, 2025** (note
 
 {{< columns >}}
 
-Authors who [submit their work to BOSC](/events/bosc-2025/submit/) can request ISMB registration fee support on the abstract submission form (these requests are not seen by reviewers). This initiative is funded by [sponsorships](/events/sponsors/).
+Authors who [submit their work to BOSC](/events/bosc-2025/submit/) can request ISMB registration fee support on the abstract submission form (these requests are not seen by reviewers). This initiative is funded by [sponsorships](/events/bosc/sponsors/).
 
 Only presenting authors whose abstracts are accepted for talk or poster presentation are eligible for this fee waiver, and depending on the number of applicants, not all requests will be granted.
 

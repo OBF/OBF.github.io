@@ -4,6 +4,8 @@ date: "2018-12-11T19:10:26+00:00"
 guid: https://www.open-bio.org/wp/?page_id=14
 title: Event Awards
 url: /event-awards/
+aliases:
+  - /travel-awards/
 
 ---
 ## OBF Event Fellowships
