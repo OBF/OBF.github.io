@@ -18,3 +18,7 @@ Through our fiscal sponsor, [Software in the Public Interest, Inc.](http://spi-
 
 [Donate!
 ](https://co.clickandpledge.com/advanced/default.aspx?wid=66788#)
+
+### GitHub Sponsors
+
+If you have a GitHub account, you can also support the OBF with a one-time or monthly contribution through [GitHub Sponsors](https://github.com/sponsors/OBF).
