@@ -9,3 +9,11 @@
 {{ with .Params.logo_max_width }}
 <style>article a > img { max-width: min(100%, {{ . | safeCSS }}); }</style>
 {{ end }}
+{{- /* logo_gap (e.g. 12px) adds vertical space between linked logos stacked directly on top of each other. */ -}}
+{{ with .Params.logo_gap }}
+<style>article a + a > img { margin-top: {{ . | safeCSS }}; }</style>
+{{ end }}
+{{- /* aws_logo_max_width (e.g. 300px) shows the AWS logo smaller than the other logos on the page. */ -}}
+{{ with .Params.aws_logo_max_width }}
+<style>article a > img[src*="AWS_logo"] { max-width: min(60%, {{ . | safeCSS }}); }</style>
+{{ end }}
