@@ -148,6 +148,17 @@ image, use this html:
 - Photos/Images in posts
    - Images in the arcticle preview on the frontpage/blog page will only show up if they are part of the first paragraph
 
+## Yearly BOSC checklist
+
+When you create the pages for the next BOSC and CollaborationFest:
+
+1. Move the aliases `/events/bosc/` and `/bosc/` from the old BOSC page (e.g., `content/page/bosc-2027.md`) to the new one.
+2. Move the aliases `/events/bosc/collaborationfest/` and `/events/collaborationfest/` from the old CollaborationFest page to the new one.
+3. Update `content/page/events.md`: list the new events under "Upcoming events" and move the old ones to "Recent events".
+4. Add the previous BOSC to the list in `content/page/about-bosc.md`.
+
+Each alias should be on only one page, so remove it from the old page when you add it to the new one.
+
 ## Steps taken to port content from old WP site
 
 1. Create XML export of existing WP site with all pages & posts
