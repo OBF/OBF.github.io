@@ -4,7 +4,7 @@ category:
   - event-fellowship
 cover:
   alt: photo2
-  image: /wp-content/uploads/2024/11/photo2.png
+  image: /wp-content/uploads/2024/11/photo2.jpg
 date: "2024-11-21T15:54:50+00:00"
 guid: https://www.open-bio.org/?p=8316
 tag:
@@ -41,6 +41,6 @@ Figure 2. Digitization images of bee specimens from Taiwan and their label data.
 
 Publicly available field and natural history collection data brings awareness and efforts to bee studies globally. The ICE symposium provided the opportunity for bee researchers to network and discuss projects, collaborations, and best practices for open-source tools. I am endlessly grateful to the Open Bioinformatics Foundation (OBF) for supporting my attendance at ICE, allowing me to enact our goals to contribute to open science by sharing our approaches and ideas to mitigate gaps in bee biodiversity knowledge. ICE has by far been my favorite conference I have ever attended! In addition to the success of the symposium, I was selected to receive a Presentation Award for Young Scientists (PAYS), all thanks to OBF. I highly encourage applications to the OBF Event Fellowship, as without their generosity, I would not have been able to meet such an important and inspiring group of researchers.
 
-![](/wp-content/uploads/2024/11/figure3-1024x748.png)
+![](/wp-content/uploads/2024/11/figure3-1024x748.jpg)
 
 Figure 3. Symposium speakers, organizers, and attendees at ICE 2024.

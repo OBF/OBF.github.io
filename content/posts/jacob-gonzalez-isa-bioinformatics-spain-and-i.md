@@ -59,4 +59,4 @@ The Open Bioinformatics Foundation has helped me lay the first stone in the brid
 
 ¡Gracias y hasta pronto!
 
-![](/wp-content/uploads/2024/10/image.png)After three tiring and overwhelming days, I deserved a delicious dish of paella! Fun fact: paella originated in Valencia, so it is actually more a regional, Valencian dish than a Spanish one.
+![](/wp-content/uploads/2024/10/image.jpg)After three tiring and overwhelming days, I deserved a delicious dish of paella! Fun fact: paella originated in Valencia, so it is actually more a regional, Valencian dish than a Spanish one.
