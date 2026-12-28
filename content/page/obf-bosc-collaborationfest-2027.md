@@ -23,7 +23,7 @@ BOSC has organized CollaborationFests (aka CoFests) every year before or after I
 
 ### Dates
 
-Friday July 23 to Saturday July 24 (right after ISMB 2027).
+Probably Friday July 23 to Saturday July 24, 2027 (to be confirmed), right after ISMB/ECCB 2027.
 
 ### How to sign up
 
