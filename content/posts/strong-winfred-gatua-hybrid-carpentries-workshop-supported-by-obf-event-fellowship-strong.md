@@ -38,6 +38,6 @@ The next step includes applying for funding from other organizations to facilita
 
 Below is a photo of the workshop in progress, a screenshot showing virtual participants, and a group photo at the end of the workshop.
 
-![](/wp-content/uploads/2023/03/DSC_0380-1024x683.jpg)![](/wp-content/uploads/2023/03/Zoom_screenshot-1024x530.jpeg)
+![](/wp-content/uploads/2023/03/DSC_0380-1024x683.jpg)![](/wp-content/uploads/2023/03/Zoom_screenshot.jpeg)
 
-![](/wp-content/uploads/2023/03/IMG_5250-3-1024x683.jpg)
+![](/wp-content/uploads/2023/03/IMG_5250-3.jpg)
