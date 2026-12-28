@@ -25,7 +25,7 @@ We recognize that the high price of travel and registration can make it hard for
 
 {{< columns >}}
 
-![OBF Event awardee Ruth Nanjala and her poster at ICHG 2023](/img/2025/2025-03-11-Ruth-Nanjala-OBF-travel-awardee.png)
+![OBF Event awardee Ruth Nanjala and her poster at ICHG 2023](/img/2025/2025-03-11-Ruth-Nanjala-OBF-travel-awardee.jpg)
 
 {{< column >}}
 

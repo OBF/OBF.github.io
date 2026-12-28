@@ -17,7 +17,7 @@ editor_options:
 ---
 
 ***The*** [***Open Bioinformatics Foundation (OBF) Event Fellowship program***](/travel-awards) **aims to promote diverse participation at events promoting open-source bioinformatics software development and open science practices in the biological research community. Ruby Krasnow, a PhD student at the University of Maine, was awarded an OBF Event Fellowship to attend the [2025 ESIIL Innovation Summit](https://cu-esiil.github.io/Innovation-Summit-2025/)**.
-![A group photo of six researchers (three men and three women) taken in a classroom. A draft food web is visible on the whiteboard behind them.](/img/2025/2025-11-03-ESIIL-Summit-group4.png) *My team (Group 4) from the 2025 ESIIL Innovation Summit.*
+![A group photo of six researchers (three men and three women) taken in a classroom. A draft food web is visible on the whiteboard behind them.](/img/2025/2025-11-03-ESIIL-Summit-group4.jpg) *My team (Group 4) from the 2025 ESIIL Innovation Summit.*
 
 ## Introduction
 

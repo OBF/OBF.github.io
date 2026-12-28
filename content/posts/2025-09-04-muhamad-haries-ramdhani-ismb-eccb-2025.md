@@ -6,7 +6,7 @@ category:
  - event-fellowship
  - travel-fellowship
 cover:
-  image: /img/2025/2025-09-04-haries-ramdhani-2.png
+  image: /img/2025/2025-09-04-haries-ramdhani-2.jpg
   alt: "From left to right: Haries and his poster, Collaboration Fest and the code Haries was working on for Schema.science during the Collaboration Fest"
 
 tag:
@@ -19,7 +19,7 @@ url: /2025/09/04/2025-09-04-muhamad-haries-ramdhani-ismb-eccb-2025/
 ---
 
 **_The_** [**_Open Bioinformatics Foundation (OBF) Event Fellowship program_**](https://github.com/OBF/OBF.github.io/blob/main/travel-awards) **_aims to promote diverse participation at events promoting open-source bioinformatics software development and open science practices in the biological research community. Muhamad Haries Ramdhani,_** **_a PhD Student at the_** **_University of Aberdeen_**, **_was awarded an OBF Event Fellowship to attend_** [**_ISMB/ECCB 2025_**](https://www.iscb.org/ismbeccb2025).
-![Keynote speakers and DREAM challenges talks at the ISMB/ECCB](/img/2025/2025-09-04-haries-ramdhani-1.png)
+![Keynote speakers and DREAM challenges talks at the ISMB/ECCB](/img/2025/2025-09-04-haries-ramdhani-1.jpg)
 
 ### **The Journey to Liverpool**
 
@@ -42,7 +42,7 @@ The keynotes each provided a masterclass in a different corner of our field:
 - **Charlotte Deane** offered a dose of critical realism in her keynote, "Building the future of AI-driven structure-based drug discovery," examining both the hype and the hurdles. While showcasing powerful tools from her own lab, she cautioned that the field is hampered by biased training data and flawed benchmarks. Her talk served as a crucial reminder that new AI models do not always outperform traditional methods on realistic test sets, raising serious questions about their true ability to generalize.
 
 ### **Posters, Serendipity and Collaboration**
-![From left to right: Haries and his poster, Collaboration Fest and the code Haries was working on for Schema.science during the Collaboration Fest](/img/2025/2025-09-04-haries-ramdhani-2.png)
+![From left to right: Haries and his poster, Collaboration Fest and the code Haries was working on for Schema.science during the Collaboration Fest](/img/2025/2025-09-04-haries-ramdhani-2.jpg)
 
 The poster sessions were immense, with what I estimated to be around 500 posters presented each day in a massive venue. I came prepared with a list of posters I wanted to see and enjoyed many engaging conversations with the authors. The hall was also a hub of serendipitous networking. While wandering the aisles, I met a new friend, a fellow PhD student from Indonesia who is now at Nottingham.
 

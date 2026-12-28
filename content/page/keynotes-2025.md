@@ -30,7 +30,7 @@ In 2017, Chris was the first person to be awarded the [Exceptional Contributions
 
 <br/>
 
-<img src="/img/2025/2025-05-12-Christine-Orengo-square.png" alt ="Christine Orengo" style="width:50%"/>
+<img src="/img/2025/2025-05-12-Christine-Orengo-square.jpg" alt ="Christine Orengo" style="width:50%"/>
 
 ### Christine Orengo (University College London)
 
