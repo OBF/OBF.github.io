@@ -55,7 +55,7 @@ _At-large Member_
 >}}
 
 {{< figure
-  src="/img/NH-Sept2022-square-1.png"
+  src="/img/NH-Sept2022-square-1.jpg"
   alt="Image of Nomi Harris"
   title= "[Nomi Harris](https://www.linkedin.com/in/nomiharris)"
   link= "https://www.linkedin.com/in/nomiharris"
