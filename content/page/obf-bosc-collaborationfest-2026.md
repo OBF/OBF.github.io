@@ -6,8 +6,6 @@ title: CollaborationFest 2026
 url: /events/bosc-2026/collaborationfest
 aliases:
   - /events/bosc/collaborationfest2026/
-  - /events/bosc/collaborationfest/
-  - /events/collaborationfest/
 bosc: yes
 ---
 
