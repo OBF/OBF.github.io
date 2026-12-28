@@ -25,7 +25,7 @@ title: OBF Google Summer of Code students 2014
 url: /2014/04/26/obf-gsoc-students-2014/
 
 ---
-Hi all, I'm pleased to announce the acceptance of OBF's [Google Summer of Code 2014 (GSoC)](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) students: [![[GSoC 2014 Logo]](https://news.obf.io/wp-content/uploads/2014/01/GoogleSummer_2014logo-150x150.jpg)](https://www.google-melange.com/gsoc/homepage/google/gsoc2014)
+Hi all, I'm pleased to announce the acceptance of OBF's [Google Summer of Code 2014 (GSoC)](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) students: [![[GSoC 2014 Logo]](/wp-content/uploads/2014/01/GoogleSummer_2014logo-300x270.jpg)](https://www.google-melange.com/gsoc/homepage/google/gsoc2014)
 
 - Sarah Berkemer - " _Open source high-performance BioHaskell_" (Mentors: Christian Höner zu Siederdissen, Ketil Malde) ( [blog](http://biohaskell.org/GSoC_blog))
 - Loris Cro - " _An ultra-fast scalable RESTful API to query large numbers of VCF datapoints_" (Mentors: Francesco Strozzi, Raoul Bonnal & the BioRuby team) ( [blog](http://kappaloris.github.io/GSoC-2014-OBF/))

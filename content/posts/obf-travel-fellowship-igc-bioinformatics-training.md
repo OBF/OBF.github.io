@@ -53,5 +53,3 @@ I have a great time at Portugal. The community of the researchers whom use the i
 ![Snapseed (1)](https://vitalinabiology.files.wordpress.com/2017/06/snapseed-1.jpg?w=700)
 
 After another one hard day at the bioinformatic course. With Simon Frost and Pedro Fernandes, bioinformatics training coordinator, at the left)
-
-[![](http://feeds.wordpress.com/1.0/comments/vitalinabiology.wordpress.com/868/)](http://feeds.wordpress.com/1.0/gocomments/vitalinabiology.wordpress.com/868/)![](https://pixel.wp.com/b.gif?host=vitalinabiology.com&blog=121300637&post=868&subd=vitalinabiology&ref=&feed=1)

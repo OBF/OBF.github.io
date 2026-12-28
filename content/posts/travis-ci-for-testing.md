@@ -18,9 +18,9 @@ url: /2012/07/30/travis-ci-for-testing/
 ---
 Earlier this year [BioRuby](http://bioruby.org) and then [Biopython](http://biopython.org) and [BioPerl](http://bioperl.org) started using [Travis-CI.org](http://travis-ci.org), a hosted continuous integration service for the open source community, to run their unit tests automatically whenever their [GitHub](http://github.com) repositories are updated:
 
-- [![BioRuby on Travis-CI.org](https://secure.travis-ci.org/bioruby/bioruby.png?branch=master)](http://travis-ci.org/bioruby/bioruby/)[BioRuby](http://travis-ci.org/bioruby/bioruby/)
-- [![Biopython on Travis-CI.org](https://secure.travis-ci.org/biopython/biopython.png?branch=master)](http://travis-ci.org/biopython/biopython/)[Biopython](http://travis-ci.org/biopython/biopython/)
-- [![BioPerl on Travis-CI.org](https://secure.travis-ci.org/bioperl/bioperl-live.png?branch=master)](http://travis-ci.org/bioperl/bioperl-live/)[BioPerl](http://travis-ci.org/bioperl/bioperl-live/)
+- [BioRuby](http://travis-ci.org/bioruby/bioruby/)
+- [Biopython](http://travis-ci.org/biopython/biopython/)
+- [BioPerl](http://travis-ci.org/bioperl/bioperl-live/)
 
 The BioRuby team are also using Travis-CI for automated testing of their new 'plugin' ecosystem, BioRuby Gems, or [BioGems](http://www.biogems.info/).
 

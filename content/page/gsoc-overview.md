@@ -32,7 +32,7 @@ Info from Google:
 - Aside from the stipend and mentorship aspects, the GSoC contributor's experience in the internship closely mirrors normal work on distributed development projects. Effective work habits for distributed development are typically not taught as part of computer science curricula, yet are highly desired in the increasingly global and distributed software, IT, and biotechnology industries.
 - From the viewpoint of each open-source project, the program not only offers to pay GSoC contributors for their participation, but more importantly, offers an opportunity to recruit new developers who will hopefully go on to become regular, sustaining contributors.
 
-![](/wp-content/uploads/2019/01/mentorship-300x300.png)![](/wp-content/uploads/2019/01/global-300x300.png)![](/wp-content/uploads/2019/01/dev-experience-300x300.png)
+<img src="/wp-content/uploads/2019/01/mentorship.png" alt="" width="300"><img src="/wp-content/uploads/2019/01/global.png" alt="" width="300"><img src="/wp-content/uploads/2019/01/dev-experience.png" alt="" width="300">
 
 # GSoC Contributor Progress Reports
 

@@ -50,7 +50,7 @@ Detailed access instructions are available [here](/wp-content/uploads/2023/07/ho
 
 ## Sponsors
 
-[![](https://www.ixxi.fr/ixxi/configuration/fiche-de-configuration-charte-ENS/@@images/logo_site) \
+[![](/wp-content/uploads/2023/09/IXXI_Logo-300x177.png) \
 Complex Systems Institute](https://www.ixxi.fr/)
 
 [![](/wp-content/uploads/2023/06/ens_logo.png) \
@@ -59,7 +59,7 @@ Complex Systems Institute](https://www.ixxi.fr/)
 [![](/wp-content/uploads/2023/06/ens_rdp_logo.jpeg) \
 Laboratoire Reproduction et Développement des Plantes](http://www.ens-lyon.fr/RDP/)
 
-[![](https://www.france-bioinformatique.fr/wp-content/uploads/logo-ifb-couleur.svg)](http://www.ens-lyon.fr/RDP/)
+[![French Institute of Bioinformatics](/wp-content/uploads/2023/09/IFB-HAUT-COULEUR-GRAND-300x150.png)](https://www.france-bioinformatique.fr/en/home/)
 Thanks to the support from [French Institute of Bioinformatics](https://www.france-bioinformatique.fr/en/home/) and [PSMN](http://www.ens-lyon.fr/PSMN/doku.php?id=en:accueil), virtual machines will be available to attendees.
 
 ## History

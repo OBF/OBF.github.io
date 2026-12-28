@@ -20,7 +20,7 @@ title: Call for Organization Admins for OBF's 2014 Google Summer of Code partici
 url: /2014/01/14/call-for-org-admins-for-obf-2014-gsoc/
 
 ---
-_**Update: The deadline for responding has been extended to January 25.**_ [![GoogleSummer_2014logo](https://news.obf.io/wp-content/uploads/2014/01/GoogleSummer_2014logo-300x270.jpg)](http://www.google-melange.com/gsoc/homepage/google/gsoc2014) The 2014 Google Summer of Code (GSoC) is coming up soon. The [published timeline](http://www.google-melange.com/gsoc/events/google/gsoc2014 "2014 GSoC Timeline") puts the mentoring organization applications from Feb 3 to 14.
+_**Update: The deadline for responding has been extended to January 25.**_ [![GoogleSummer_2014logo](/wp-content/uploads/2014/01/GoogleSummer_2014logo-300x270.jpg)](http://www.google-melange.com/gsoc/homepage/google/gsoc2014) The 2014 Google Summer of Code (GSoC) is coming up soon. The [published timeline](http://www.google-melange.com/gsoc/events/google/gsoc2014 "2014 GSoC Timeline") puts the mentoring organization applications from Feb 3 to 14.
 
 OBF participated on behalf of our member projects in [2010](/wiki/Google_Summer_of_Code_2010), [2011](/wiki/Google_Summer_of_Code_2011), and [2012](/wiki/Google_Summer_of_Code_2012). Those participations were both important and successful. Through them, our projects gained new contributors, new features, and new community members. The mentors involved from our projects learned as much from the experience as the students, and formed bonds. The mentoring organization payment allowed OBF to sponsor community events and infrastructure.
 

@@ -117,7 +117,7 @@ Many thanks to the Biopython developers and community for making this release po
 
 Thank you all.
 
-![[Biopython Logo]](https://news.open-bio.org/wp-content/uploads/2013/12/biopython-300x84.jpg)
+<img src="/wp-content/uploads/2013/12/biopython.jpg" alt="Biopython Logo" width="300">
 
 P.S. You can follow [@Biopython on Twitter](https://twitter.com/Biopython)
 
