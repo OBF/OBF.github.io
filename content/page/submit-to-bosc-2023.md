@@ -24,7 +24,7 @@ submit your abstract by March 31, 2023; hear by April 6 whether it’s accepted 
 
 ![Photo from BOSC 2022](/wp-content/uploads/2022/12/Nicole-Nomi-BOSC-poster-Moni-ChrisF-1.jpeg)
 
-![Poster from BOSC 2022](/wp-content/uploads/2022/11/Festus-Nyastimi-poster-BOSC2022.png)
+![Poster from BOSC 2022](/wp-content/uploads/2022/11/Festus-Nyastimi-poster-BOSC2022.jpg)
 
 ### Key Dates
 

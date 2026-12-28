@@ -31,7 +31,7 @@ Limited remote participation will be possible, but engagement opportunities will
 
 {{< column >}}
 
-![Lunch at CoFest 2023](/wp-content/uploads/2023/08/CoFest2023-lunch-1-736x1024.png)
+![Lunch at CoFest 2023](/wp-content/uploads/2023/08/CoFest2023-lunch-1-736x1024.jpg)
 
 {{< endcolumns >}}
 
