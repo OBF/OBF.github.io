@@ -14,7 +14,7 @@ Google Summer of Code (GSoC) is an internship program for open-source projects. 
 
 # GSoC 2022
 
-After yet another successful year as a GSoC organisation in 2021, OBF was once again a GSoC mentoring organisation in 2022. Interested mentors and GSoC contributors should subscribe to the OBF and GSoC mailing lists (see more on the [Contact page](/wp/events/gsoc/gsoc-contact/)). Please announce yourself, so we know who you are! The details of each of our project ideas are listed [in this page](/wp/events/gsoc/gsoc-project-ideas/), including potential mentors.
+After yet another successful year as a GSoC organisation in 2021, OBF was once again a GSoC mentoring organisation in 2022. Interested mentors and GSoC contributors should subscribe to the OBF and GSoC mailing lists (see more on the [Contact page](/events/gsoc/gsoc-contact/)). Please announce yourself, so we know who you are! The details of each of our project ideas are listed [in this page](/events/gsoc/gsoc-project-ideas/), including potential mentors.
 
 ## Facts and links
 

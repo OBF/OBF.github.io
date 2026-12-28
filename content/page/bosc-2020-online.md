@@ -9,7 +9,7 @@ title: BOSC 2020 Online
 url: /events/bosc-2020/
 
 ---
-### Check out the complete [BOSC 2020 conference schedule](/events/bosc/schedule/)!
+### Check out the complete [BOSC 2020 conference schedule](/events/bosc-2020/schedule/)!
 
 #### Blog posts about BCC2020: [Lessons learned from organizing a virtual conference](/2020/08/13/lessons-learned/); [Why planning an online conference is hard.](/2020/09/01/planning-an-online-conference-is-hard/)
 
@@ -17,19 +17,19 @@ url: /events/bosc-2020/
 
 # BOSC 2020
 
-[BCC2020](https://bcc2020.github.io/), the first Bioinformatics Community Conference, brought together the Galaxy Community Conference (GCC) and the Bioinformatics Open Source Conference (BOSC) in a joint ONLINE meeting in July 2020. Participants from 62 countries joined us for sessions scheduled twice a day to accommodate both western and eastern hemispheres. [Keynote speakers](https://bcc2020.github.io/keynotes/) were Abigail Cabunoc Mayes, Lincoln Stein, and Prashanth Suravajhala. Check out the conference schedule [here](/events/bosc/schedule/).
+[BCC2020](https://bcc2020.github.io/), the first Bioinformatics Community Conference, brought together the Galaxy Community Conference (GCC) and the Bioinformatics Open Source Conference (BOSC) in a joint ONLINE meeting in July 2020. Participants from 62 countries joined us for sessions scheduled twice a day to accommodate both western and eastern hemispheres. [Keynote speakers](https://bcc2020.github.io/keynotes/) were Abigail Cabunoc Mayes, Lincoln Stein, and Prashanth Suravajhala. Check out the conference schedule [here](/events/bosc-2020/schedule/).
 
 The Bioinformatics Open Source Conference (BOSC) has been [held annually since 2000](/events/bosc/about/). [BOSC 2019](/events/bosc-2019/) was part of [ISMB/ECCB](https://www.iscb.org/ismbeccb2019) in Basel.
 
 ## Key Dates
 
 - April 21: [BCC registration](https://bcc2020.github.io/Registration/) opens
-- May 8: [Abstract submission](/events/bosc/submit/) deadline
+- May 8: Abstract submission deadline
 - July 10: [Early registration](https://bcc2020.github.io/Registration/) ends
 - July 15: [Late registration](https://bcc2020.github.io/Registration/) ends
 - July 16 (July 17 in eastern hemisphere): [pre-BCC open house](/2020/07/08/bcc2020-pre-conference-open-house/) for registered attendees
 - July 17-18 (July 18-19 in eastern hemisphere): BCC2020 optional [training sessions](https://bcc2020.sched.com/overview/subject/Training)
-- **July 19-21 (July 20-22 in eastern hemisphere): [BOSC 2020](/events/bosc/schedule/)**, part of [BCC2020](https://bcc2020.github.io/) (online)
+- **July 19-21 (July 20-22 in eastern hemisphere): [BOSC 2020](/events/bosc-2020/schedule/)**, part of [BCC2020](https://bcc2020.github.io/) (online)
 - July 22-23 and 24-25: [CoFest](/events/bosc-2020/bosc-2020-collaborationfest/) and CoFest Encore
 
 ## Session Topics
@@ -90,7 +90,7 @@ Kai Blin, Kai Blumberg, Christian Brueffer, J. Harry Caufield, Peter Cock, Arun 
 
 BOSC has been held yearly since 2000. See [information about the first 19 BOSC conferences.](/events/bosc/about#Past_BOSCs)
 
-[BOSC 2019](/events/bosc-2019/) was part of [ISMB/ECCB 2019](https://www.iscb.org/ismbeccb2019) in Basel, Switzerland. See the full [BOSC 2019 schedule of talks, posters](/events/bosc/schedule/) and [Birds of a Feather](/events/bosc/bofs/) meetups.
+[BOSC 2019](/events/bosc-2019/) was part of [ISMB/ECCB 2019](https://www.iscb.org/ismbeccb2019) in Basel, Switzerland. See the full [BOSC 2019 schedule of talks, posters](/events/bosc-2019/bosc-2019-schedule/) and Birds of a Feather meetups.
 
 [BOSC 2018](/wiki/BOSC_2018) was held June 26-27, 2018 (with training days June 24-25 and a CollaborationFest June 28-29) at Reed College in Portland, Oregon as part of [the GCCBOSC 2018 bioinformatics community conference](https://gccbosc2018.sched.com/) co-hosted with the Galaxy Community Conference.
 

@@ -43,7 +43,7 @@ Two well-attended evening events got BOSC participants mingling: a dinner at a c
 
 ![Julie McMurry and her dog at the GigaScience party](/wp-content/uploads/2023/08/image2-1-768x1024.jpg)Julie McMurry and her dog at the GigaScience party
 
-Speaking of sponsors, we are grateful to our [BOSC 2023 sponsors](/events/sponsors/): Platinum Sponsor [Chan-Zuckerberg Initiative](https://chanzuckerberg.com/), and Silver Sponsors [GigaScience](https://academic.oup.com/gigascience), [Genevia](https://geneviatechnologies.com/), and [Software Sustainability Institute](https://www.software.ac.uk/). With their help, we were able to offer free registration to 15 BOSC participants, 13 of whom are from groups that are underrepresented in our communities.
+Speaking of sponsors, we are grateful to our [BOSC 2023 sponsors](/events/sponsors-2023/): Platinum Sponsor [Chan-Zuckerberg Initiative](https://chanzuckerberg.com/), and Silver Sponsors [GigaScience](https://academic.oup.com/gigascience), [Genevia](https://geneviatechnologies.com/), and [Software Sustainability Institute](https://www.software.ac.uk/). With their help, we were able to offer free registration to 15 BOSC participants, 13 of whom are from groups that are underrepresented in our communities.
 
 ![BOSC 2023 Chair Nomi Harris thanking Platinum Sponsor, the Chan Zuckerberg Initiative](/wp-content/uploads/2023/08/image1-1-1024x602.jpg)BOSC 2023 Chair Nomi Harris thanking Platinum Sponsor, the Chan-Zuckerberg Initiative
 

@@ -49,4 +49,4 @@ Homepage: [Ewan Birney](https://www.ebi.ac.uk/%7Ebirney/), Twitter: [@ewanbirney
 
 * * *
 
-The [BOSC 2015 call for abstracts is currently open](http://news.open-bio.org/news/2015/03/bosc-2015-call-for-abstracts/), and [BOSC/ISMB/ECCB 2015 registration](https://www.iscb.org/ismbeccb2015-registration) has also just opened. We hope to see you in Dublin!
+The [BOSC 2015 call for abstracts is currently open](/2015/03/05/bosc-2015-call-for-abstracts/), and [BOSC/ISMB/ECCB 2015 registration](https://www.iscb.org/ismbeccb2015-registration) has also just opened. We hope to see you in Dublin!

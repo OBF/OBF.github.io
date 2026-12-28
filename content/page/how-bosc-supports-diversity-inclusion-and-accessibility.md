@@ -27,7 +27,7 @@ The Open Bioinformatics Foundation, **funds the [OBF event fellowships](/event-a
 
 {{< columns >}}
 
-**Authors who submit their work to BOSC can request ISMB registration fee support** on the submission form (these requests are not seen by reviewers). This initiative is funded by [sponsorships](/events/sponsors/).
+**Authors who submit their work to BOSC can request ISMB registration fee support** on the submission form (these requests are not seen by reviewers). This initiative is funded by [sponsorships](/events/bosc/sponsors/).
 
 Since we introduced this option three years ago, we've been able to offer free registration to dozens of people, most of whom are from groups underrepresented at ISMB/BOSC:
 

@@ -37,6 +37,6 @@ If you are wondering what happens exactly at a CodeFest, I suggest Brad's [blog 
 
 Please note that while there is no registration fee for the [BOSC Codefest 2014](/wiki/Codefest_2014), please do fill in the registration form to help with the planning/catering.
 
-We're hoping all the Codefest participants will stay for the BOSC meeting itself, which requires formal paid registration as one of the big ISCB 2014 conference's SIG satellite meetings. Note that we're offering a [BOSC fee waiver for student speakers](http://news.open-bio.org/news/2014/03/free-student-presenters-bosc-2014/), this year. If you are going to BOSC, please remember to [submit your BOSC abstracts](http://news.open-bio.org/news/2014/03/bosc-2014-call-for-abstracts/) this week!
+We're hoping all the Codefest participants will stay for the BOSC meeting itself, which requires formal paid registration as one of the big ISCB 2014 conference's SIG satellite meetings. Note that we're offering a [BOSC fee waiver for student speakers](/2014/03/19/free-student-presenters-bosc-2014/), this year. If you are going to BOSC, please remember to [submit your BOSC abstracts](/2014/03/04/bosc-2014-call-for-abstracts/) this week!
 
 Peter

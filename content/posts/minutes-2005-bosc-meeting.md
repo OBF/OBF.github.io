@@ -30,7 +30,7 @@ url: /2005/06/23/minutes2005-bosc-meeting/
 
 ### New Bylaws, Membership
 
-Hilmar presentation of the [new OBF bylaws](http://news.open-bio.org/archives/uploads/OBF-Election-Bylaws-1.pdf). We reviewed it and made comments. Some time later he finished.
+Hilmar presentation of the new OBF bylaws. We reviewed it and made comments. Some time later he finished.
 
 Discussion: how does someone become a member?
 

@@ -80,7 +80,7 @@ In 2018, BOSC partnered with the Galaxy Community Conference (GCC) in a very suc
 [BOSC 2024](/events/bosc-2024/), the 25th annual Bioinformatics Open
 Source Conference, took place July 15-16, 2024 as part of
 [ISMB 2024](https://www.iscb.org/ismb2024/home) in Montreal, Canada
-and online. It was followed by [CoFest 2024](/events/bosc-2024/ismb-collaborationfest-2024/).
+and online. It was followed by [CoFest 2024](/events/bosc-2024/obf-bosc-collaborationfest-2024/).
 
 [BOSC 2025](/events/bosc-2025/) took place in Liverpool, UK, as part
 of the large [ISMB/ECCB 2025](https://www.iscb.org/ismbeccb2025/home)

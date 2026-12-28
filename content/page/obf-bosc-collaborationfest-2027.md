@@ -46,4 +46,4 @@ these activities are on dynamically updated Github pages, and will only be fully
 
 ### Code of Conduct
 
-As part of ISMB 2027, CollaborationFest 2027 is covered by the [ISCB Code of Ethics and Professional Conduct](https://www.iscb.org/iscb-policy-statements/iscb-code-of-ethics-and-professional-conduct).
+As part of ISMB 2027, CollaborationFest 2027 is covered by the [ISCB Code of Ethics and Professional Conduct](https://www.iscb.org/about-iscb/policy-statements-bylaws-and-legal-documents/code-of-ethics-and-professional-conduct).
