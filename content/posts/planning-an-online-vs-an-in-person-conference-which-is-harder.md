@@ -25,7 +25,7 @@ _**Before we go any further, who are you?**_ This post was written by Nomi Harri
 
 **_What was the original plan for BCC2020, and wha_ t changed?** BCC2020 was originally going to take place in Toronto. The organizing committee made the decision in March to move it online, and it became increasingly clear with every day that passed that there was no way we could have held the conference in person in Toronto as originally planned.
 
-![](/wp-content/uploads/2020/09/image4.png)_The original BCC home page showed the Toronto skyline at night._
+![](/wp-content/uploads/2020/09/image4.jpg)_The original BCC home page showed the Toronto skyline at night._
 
 **_Who runs these meetings, anyw_ ay?** One thing to understand about BCC2020 is that aside from a few Galaxy people for whom planning conferences is part (a small part) of their job, all the organizers are volunteers. We have regular jobs, and we work on conference organization during our evenings and weekends.
 
@@ -51,7 +51,7 @@ The fact that Remo was new and still in active development led to some issues (f
 
 **_Tangent: serendipity at online meetings--it happens._** While I’m on that subject, let me share an anecdote that didn’t make it into the “lessons learnt” post. One evening during the conference, I needed to talk to Dave Clements, but I wasn’t sure where he was. He wasn’t answering email or responding in Discord. But as I wandered through our virtual buildings, I happened to spot him in the poster building. He was at one of the sponsor tables, chatting with someone there (I could tell that they were talking because of the little microphone icons on their photos). I could choose to approach the table and break in on their conversation, or wait until they were done. It was uncannily similar to wandering through a conference center and serendipitously seeing someone you knew.
 
-![](/wp-content/uploads/2020/09/image9-1024x815.png)_I ran into some old friends at the pre-meeting open house._
+![](/wp-content/uploads/2020/09/image9-1024x815.jpg)_I ran into some old friends at the pre-meeting open house._
 
 _**How do you walk and talk at a virtual meeting?**_ That story might give you a sense of one reason running an online conference is hard: you have to come up with substitutes for things that you get for free in real life, like walking around a conference center and using your voice to talk to people. We couldn’t find a single technology platform that supported threaded, persistent chat in addition to video conferencing, so we ended up using Discord as well as Remo.
 
