@@ -36,7 +36,7 @@ _**New Logo:**_
 
 Biopython now has a new [logo](http://biopython.org/wiki/Logo), contributed by Patrick Kunzmann. Drawing on our original logo (with two yellow snakes) and the current Python logo, this shows a yellow and blue snake forming a double helix.
 
-![](https://news.open-bio.org/wp-content/uploads/2017/07/biopython_logo_l-300x200.png)![[Biopython Logo]](https://news.open-bio.org/wp-content/uploads/2013/12/biopython-300x84.jpg) _**Setup changes:**_
+![](/img/2017/2017-07-11-Biopython-logo.png)<img src="/wp-content/uploads/2013/12/biopython.jpg" alt="Biopython Logo" width="300"> _**Setup changes:**_
 
 We now explicitly recommend installation using pip, rather than the classic "python setup.py install" approach. In a related change, we now depend on the Python package setuptools (rather than the older package distutils in the Python standard library) and have made the dependency on NumPy explicit and automatic (except on Jython).
 

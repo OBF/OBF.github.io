@@ -50,5 +50,3 @@ In summary my first BOSC experience was very intense and highly interesting. I m
 > [#bosc2017](https://twitter.com/hashtag/bosc2017?src=hash) cheers! Thanks for this great conference [pic.twitter.com/m6oO8Wbbky](https://t.co/m6oO8Wbbky)
 >
 > — Jonathan Sobel (@JonathanSobel1) [July 23, 2017](https://twitter.com/JonathanSobel1/status/889229547102666752)
-
-[![](http://feeds.wordpress.com/1.0/comments/jonathansobel1.wordpress.com/73/)](http://feeds.wordpress.com/1.0/gocomments/jonathansobel1.wordpress.com/73/)

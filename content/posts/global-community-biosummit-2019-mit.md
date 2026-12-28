@@ -17,8 +17,6 @@ url: /2019/12/17/global-community-biosummit-2019-mit/
 
 _The [Open Bioinformatics Foundation (OBF)](https://www.open-bio.org) sponsors a Travel Fellowship program aimed at increasing diverse participation at events promoting Open Source bioinformatics software development and open science in the biological research community. Arunav Konwar's participation at_ [Global Community Biosummit (GCBS),](https://www.biosummit.org/) _2019 was supported by this fellowship. Find more information [here.](/travel-awards/)_
 
-![No photo description available.](https://scontent.fgau3-1.fna.fbcdn.net/v/t1.0-9/s960x960/67842987_2309735785809363_3830016113882693632_o.jpg?_nc_cat=101&_nc_oc=AQm74VYRk_p9ARtE5OLImFJCu8MxugqdsQ55hIVnqJnTXHznMYznmJQHelCqxSxfAes&_nc_ht=scontent.fgau3-1.fna&oh=58c849b2e805e6e004f10d37e9558771&oe=5E56663C)
-
 I recently had the opportunity to attend the [Global Community Biosummit (GCBS),](https://www.biosummit.org/) which took place between October 11-13 at the Massachusetts Institute of Technology (MIT) in Cambridge, MA, USA.
 
 
@@ -35,7 +33,7 @@ Conferences can be an incredible opportunity for people to learn from and connec
 
 A day before the conference many participants could sign up for lab tours in and around Boston. This included visits to [Gingko Bioworks](https://www.ginkgobioworks.com/)' labs, Boslab (a local community lab in Somerville), Makers' Asylum (hacker lab in Cambridge, MA), etc. This gave participants a better idea of the overall DIY scene and ecosystem in the area that co-exists with the big-name universities.
 
-![](/wp-content/uploads/2019/12/cambridge-1024x768.jpg)Cambridge, Massachusetts, USA. Photo by Arunav Konwar
+![](/img/2019/2019-12-17-Cambridge-MA.jpg)Cambridge, Massachusetts, USA. Photo by Arunav Konwar
 
 **DAY 1**
 

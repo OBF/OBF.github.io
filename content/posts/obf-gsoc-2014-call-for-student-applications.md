@@ -8,7 +8,7 @@ title: 'OBF GSoC 2014: Call for student applications'
 url: /2014/03/09/obf-gsoc-2014-call-for-student-applications/
 
 ---
-[![Google Summer of Code 2014](https://news.obf.io/wp-content/uploads/2014/01/GoogleSummer_2014logo-300x270.jpg)](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/about_page) Are you a university student and interested in spending the summer developing open-source bioinformatics software?
+[![Google Summer of Code 2014](/wp-content/uploads/2014/01/GoogleSummer_2014logo-300x270.jpg)](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/about_page) Are you a university student and interested in spending the summer developing open-source bioinformatics software?
 
 (Good! Keep reading.)
 

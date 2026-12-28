@@ -28,7 +28,7 @@ The team started the summit by touring Buni Innovation hub, open space at the Co
 
 Later, we visited SticLab – the House of Innovation, an open maker space co-founded by AfricaOSHers: Paul Nyakyi and Eng. Valerian Sanga. We saw the various on-going projects such as green farming using hydroponics, green fish farming, the MAJIPesa – water vending pump and the e-waste 3D printers and the SangaBoard they designed. They support open science by making the prototype, blueprints and codes available for the public to use and modify. As a result of embracing openness, several collaborations from other innovators enabled then redesign and modify SangaBoard v1.0 to the more improved version 2.0. I led a breakout session on Open Access Journals. During that discussion, we highlighted the various principles of Open Science which are accessibility, sharing, inclusiveness, collaboration, quality and integrity. We agreed that open is not necessarily free but can also mean that open innovations are more affordable than the traditional models thus making them easier to access, and in addition, the prototypes are available for modification. This was the motivation behind the innovation of the OpenFlexure Microscope. We covered various topic such as types of open access – green and gold, open access versus predatory journals, methods of identifying genuine open access journals, among other issues.
 
-![](/wp-content/uploads/2019/05/keynote2-3-1024x1024.jpg)
+![](/wp-content/uploads/2019/05/keynote2-3.jpg)
 
 **Day 2**
 
@@ -42,6 +42,6 @@ Dr EliAmani, an associate professor at the [Nelson Mandela African Institution o
 
 Inclusivity was discussed focusing mainly on the role of women in open science during a breakout session and also a panel discussion in which I participated. We discussed how we can, as the scientific community, increase the interest of girls to STEM subjects. One solution was to increase mentorship to them through achieved female scientists o cab be their role models. In terms of open science, we discussed that as open science philosophy, principles and policies are being gradually developed, they should not inherit the exclusive tendencies that affect the scientific world.
 
-![](/wp-content/uploads/2019/05/groupphotot-1024x682.jpg)
+![](/wp-content/uploads/2019/05/groupphotot.jpg)
 
 Overall, I had a beautiful experience visiting my neighbor country, Tanzania, for the first time. I can hardly wait for next year's in Cameroon! I wish to thank the Open Bioinformatics Foundation for supporting me with a Travel fellowship.

@@ -23,6 +23,6 @@ Apart from the interesting talk, ECC2024 gave me an invaluable opportunity to pr
 
 Lastly, I am very grateful to my supervisor, Prof. Dr. Chris Lauber for supporting my attendance at this conference. Again, I thank the OBF for awarding me a travel fellowship to partially cover my travel expenses, and extend my appreciation to the CoViPa consortium, which supports this project. Their support has been instrumental in making my participation at ECCB2024 possible.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXegAJldskVt2TbsCkcd_VCu6oueyFbzCqTwvsPZqnWK0YJLCSJ-cifViqeKuxHtdyPAIIAE_AQ3nuvBQ-YOrLpqs6tiw-Hy5Qm0Y34WMeZiyIHCndz30MuPqTUeNoyxqM5w0FKN2q_E4FT90Qo4z93bYqBoab5pKFWRajV76g?key=cDoeJpbBYNOq_K7Ook9MWw)
+![](/img/2024/2024-11-04-ECCB2024-memories.jpg)
 
 Memories from ECCB2024 – Sharing insights from my research and discussing the open science perspective, while connecting with new colleagues from around the world.

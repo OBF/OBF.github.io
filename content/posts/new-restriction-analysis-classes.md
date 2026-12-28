@@ -8,7 +8,7 @@ summary: |-
   Rob Edwards and Heikki Lehvaslaiho have been writing new restriction analysis classes. These will eventually replace the long serving Bio::Tools::RestrictionEnzyme by Steve Chervitz. The first working
   versions are in CVS.
 
-  [A UML graph](http://bio.perl.org/images/bio_restriction.png) shows the class relationships. A more verbose overview is below.
+  [A UML graph](https://web.archive.org/web/20030915175328/http://bio.perl.org/images/bio_restriction.png) shows the class relationships. A more verbose overview is below.
 title: new restriction analysis classes
 url: /2003/07/15/new-restriction-analysis-classes/
 
@@ -16,7 +16,7 @@ url: /2003/07/15/new-restriction-analysis-classes/
 Rob Edwards and Heikki Lehvaslaiho have been writing new restriction analysis classes. These will eventually replace the long serving Bio::Tools::RestrictionEnzyme by Steve Chervitz. The first working
 versions are in CVS.
 
-[A UML graph](http://bio.perl.org/images/bio_restriction.png) shows the class relationships. A more verbose overview is below.
+[A UML graph](https://web.archive.org/web/20030915175328/http://bio.perl.org/images/bio_restriction.png) shows the class relationships. A more verbose overview is below.
 
 **Bio::Restriction::Enzyme** class knows (almost) everything there to know about restriction enzymes.
 
