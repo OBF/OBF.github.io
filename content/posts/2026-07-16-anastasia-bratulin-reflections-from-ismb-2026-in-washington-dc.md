@@ -24,7 +24,7 @@ This July, I had the pleasure of attending the International Conference on Intel
 
 I presented my own research, "Curating Gene Symbol Relationships for the Resolution of Gene Symbol Ambiguity" as a five minute talk in the joint BOSC/BOKR session and during the poster sessions. Gene symbol ambiguity is a challenge, when manually parsing literature and for the development and maintenance of biological datasets. My research focuses on annotating gene symbol aliases to improve genomic data quality, interoperability, and downstream analyses. Presenting this work sparked valuable discussions and it was encouraging to have conversations with others with the same problems as mine and hearing how my work is helpful to them.
 
-![Presenting my work in the joint BOSC/BOKR session](/img/2026/2026-07-16-me-presenting.png)
+![Presenting my work in the joint BOSC/BOKR session](/img/2026/2026-07-16-anastasia-presenting.jpg)
 Throughout BOSC, speakers emphasized the importance of FAIR data, interoperability, genomic standards, scalable data integration, and reproducible computational biology. As biological datasets continue to grow, ensuring that data can be interpreted and reused across platforms has become as important as generating the data itself. It was encouraging to see so many researchers developing open standards and infrastructure that make collaborative science possible.
 Three BOSC talks stood out to me because of how helpful they were to my own research.
 

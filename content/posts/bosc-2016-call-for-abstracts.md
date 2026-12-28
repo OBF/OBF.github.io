@@ -30,7 +30,7 @@ Call for Abstracts for the 17th Annual Bioinformatics Open Source Conference (BO
 
 Important Dates:
 
-[![[ISMB 2016 logo]](https://news.obf.io/wp-content/uploads/2016/03/ismb2016.png)](http://www.iscb.org/ismb2016)
+[![[ISMB 2016 logo]](/wp-content/uploads/2016/03/ismb2016.png)](http://www.iscb.org/ismb2016)
 
 - Call for one-page abstracts opens: March 1, 2016
 - [Abstract submission](/wiki/BOSC_Abstract_Submission) deadline: April 1, 2016 \- _extended to Monday 4 April 2016_

@@ -16,7 +16,7 @@ This page is a summary of the [official rules and procedures](https://github.com
 
 _The OBF Event Fellowship was previously offered under the title OBF Travel Fellowship._
 
-![](/wp-content/uploads/2019/02/anisha-keshavan-conf-1024x755.jpg)
+![](/wp-content/uploads/2019/02/anisha-keshavan-conf.jpg)
 
 # WHAT ARE THE SELECTION CRITERIA?
 

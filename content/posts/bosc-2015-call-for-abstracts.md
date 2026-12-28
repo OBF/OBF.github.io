@@ -33,7 +33,7 @@ Call for Abstracts for the 16th Annual Bioinformatics Open Source Conference (BO
 
 Important Dates:
 
-[![ismb_eccb_2015](https://news.obf.io/wp-content/uploads/2015/03/ismb_eccb_2015_dublin.png)](http://www.iscb.org/ismbeccb2015)
+[![ismb_eccb_2015](/wp-content/uploads/2015/03/ismb_eccb_2015_dublin.png)](http://www.iscb.org/ismbeccb2015)
 
 - March 24, 2015: Registration opens for ISMB and BOSC ( [https://www.iscb.org/ismbeccb2015-registration](https://www.iscb.org/ismbeccb2015-registration))
 - April 3, 2015: Deadline for [submitting BOSC abstracts](/wiki/BOSC_Abstract_Submission)

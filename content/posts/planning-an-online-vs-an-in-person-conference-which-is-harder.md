@@ -29,7 +29,7 @@ _**Before we go any further, who are you?**_ This post was written by Nomi Harri
 
 **_Who runs these meetings, anyw_ ay?** One thing to understand about BCC2020 is that aside from a few Galaxy people for whom planning conferences is part (a small part) of their job, all the organizers are volunteers. We have regular jobs, and we work on conference organization during our evenings and weekends.
 
-![](/wp-content/uploads/2020/09/image2-1024x576.jpg)_The BCC2020 organizing committee_
+![](/wp-content/uploads/2020/09/image2.jpg)_The BCC2020 organizing committee_
 
 Many of us on the BCC2020 organizing committee have been involved in BOSC or GCC organization for years. (I, for example, was involved in planning the very first BOSC in 2000, started co-chairing it in 2010, and have chaired or co-chaired it every year since then.) So we are pretty used to doing the huge amount of work involved in planning an in-person BOSC. None of us had ever organized a large online meeting before, so there was a big learning curve. **Our recent article entitled [Lessons learnt from organizing a virtual conference](https://bcc2020.github.io/blog/lessons-learnt) discusses some of our technology choices and how we leveraged them to put on a successful online meeting.** That article touches briefly on some of the challenges we faced, but it doesn’t fully convey how much work it was--both in advance and during the event.
 
@@ -67,7 +67,7 @@ Another thing we did to increase accessibility was to pay for (with the help of 
 
 **_Time zones are hard._** One of the things that makes online conferences complicated to organize is time zones. At an in-person conference, there is only one time zone to deal with. We had participants joining us from all over the world, representing an array of time zones that included some that are, unbelievably, off by half an hour. Every schedule we dealt with had to list multiple time zones. That would have been hard enough, but since we ran the whole conference in two hemispheres, we had to list the times for every event in two hemispheres, translated into multiple time zones.
 
-![](/wp-content/uploads/2020/09/image7-1024x481.png)_A portion of one of the spreadsheets we used to deal with multiple time zones._
+![](/wp-content/uploads/2020/09/image7.png)_A portion of one of the spreadsheets we used to deal with multiple time zones._
 
 **_Many volunteers were needed._** To successfully run our online conference, we required the help of dozens of additional volunteers in addition to the people on the organizing committee. Volunteers (for whom we are extremely grateful!) were needed to help staff the Help Desk, to stream the videos during the parallel sessions, to monitor the various chat forums, and to help visitors to the poster building figure out how to find the posters they wanted to see. All of the volunteers had to be trained, and we had to assemble huge spreadsheets to organize who was volunteering when (with multiple time zones listed, of course).
 

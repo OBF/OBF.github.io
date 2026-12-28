@@ -71,7 +71,7 @@ https://twitter.com/farahzk03/status/1012079639890546688
 
 Some other talks in this session were  Intermine 2.0 by Yo Yohudi,  NIH Data Commons Introduction by David Siedzik and Snakemake by Johannas Koster. I rushed from Vollum hall where BOSC talks were organized for the Poster presentation In Performing Arts Building. The poster session was very interactive and the audience enjoyed the tea/coffee walking around and asking the presenters about their work. I think the time went by very fast and we had to rush back for the Panel discussion in Vollum hall which I missed a bit because of the ongoing conversations at the poster venue,
 
-![Presenters and attendees mingle at the GCCBOSC 2018 poster/demo session](https://news.open-bio.org/wp-content/uploads/2018/07/lots-of-people-at-poster-session-1-300x231.jpg)
+![Presenters and attendees mingle at the GCCBOSC 2018 poster/demo session](/wp-content/uploads/2019/03/lots-of-people-at-poster-session-1.jpg)
 
 As I arrived late so could attend half of the panel discussion. The panel discussion was on a topic which is of my personal interest as I am working on Provenance of the Bioinformatic workflows. The topic of the discussion was "Training and Documentation in Bioinformatics" where Fernando Perez, Tracy K. Teal, Jason Williams and Berenice Batut were guests.
 
